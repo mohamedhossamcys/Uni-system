@@ -57,6 +57,14 @@ The database consists of five core relational tables plus a `USERS` table for au
 
 ### 2. Run the Application
 1. Open the solution (`.sln`) in **Visual Studio**.
-2. Verify the connection string in the forms matches your local SQL Server instance:
-   ```csharp
-   Data Source=.;Initial Catalog=UniversityDB;Integrated Security=True
+2. Verify the connection string in the forms matches your local SQL Server instance: `Data Source=.;Initial Catalog=UniversityDB;Integrated Security=True`
+3. Build and run the project (`F5`), then log in using:
+   - **Username:** `admin`
+   - **Password:** `1234`
+
+---
+
+## Author
+
+- **[Mohamed Hossam](https://www.linkedin.com/in/mohamed-hossam-3b0654415)**
+- 
