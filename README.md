@@ -66,5 +66,5 @@ The database consists of five core relational tables plus a `USERS` table for au
 
 ## Author
 
-- **[Mohamed Hossam](https://www.linkedin.com/in/mohamed-hossam-3b0654415)**
-- 
+- LinkedIn: **[Mohamed Hossam](https://www.linkedin.com/in/mohamed-hossam-3b0654415)**
+  
